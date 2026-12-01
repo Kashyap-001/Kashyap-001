@@ -34,9 +34,9 @@ Every run ends with Playwright screenshots, end-to-end checks and a written repo
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://freelance-site.kashyap6334.workers.dev"><img src="assets/showcase.jpg" alt="3D showcase site" /></a>
+      <a href="https://freelance-site.kashyap6334.workers.dev"><img src="assets/showcase.webp" alt="3D showcase site: an anime-style sword-draw intro, filmed from the live site" /></a>
       <h3>🎨 3D Showcase</h3>
-      Interactive 3D site with an animated character, built with React Three Fiber. The contact form goes straight to Telegram.<br />
+      Interactive 3D site with an anime-style, scroll-driven sword-draw intro, built with React Three Fiber. The contact form goes straight to Telegram.<br />
       <sub><b>React · Three.js · Cloudflare Workers</b></sub>
     </td>
     <td width="50%" valign="top">
