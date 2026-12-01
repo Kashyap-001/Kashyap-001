@@ -84,7 +84,7 @@ Every run ends with Playwright screenshots, end-to-end checks and a written repo
 ## 🧰 Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,react,threejs,tailwind,vite,fastapi,cloudflare,workers,docker,aws,githubactions,git,linux,postgres,sqlite,rust&perline=9" alt="Python, TypeScript, React, Three.js, Tailwind, Vite, FastAPI, Cloudflare, Workers, Docker, AWS, GitHub Actions, Git, Linux, PostgreSQL, SQLite, Rust" />
+  <img src="https://skillicons.dev/icons?i=py,ts,go,react,threejs,tailwind,vite,fastapi,cloudflare,workers,docker,aws,githubactions,git,linux,postgres,sqlite,rust&perline=9" alt="Python, TypeScript, Go, React, Three.js, Tailwind, Vite, FastAPI, Cloudflare, Workers, Docker, AWS, GitHub Actions, Git, Linux, PostgreSQL, SQLite, Rust" />
 </p>
 <p align="center"><sub>Also: Odoo · Hono · MCP · Playwright</sub></p>
 
