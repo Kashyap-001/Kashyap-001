@@ -64,15 +64,39 @@ Every run ends with Playwright screenshots, end-to-end checks and a written repo
 
 ## 🤖 More AI projects
 
-- 💬 **[Ai_CallCenter](https://github.com/Kashyap-001/Ai_CallCenter)**: AI customer-support agent for Odoo 19. Answers WhatsApp and Live Chat, searches a knowledge base, and creates quotations, tickets and CRM leads
-- 🧠 **[second-brain-template](https://github.com/Kashyap-001/second-brain-template)**: portable memory, rules and skills for Claude Code and Cursor agents (CI-tested, MIT)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Kashyap-001/Ai_CallCenter"><img src="assets/ai-callcenter.jpg" alt="AI Customer Support for Odoo 19" /></a>
+      <h3>💬 Ai_CallCenter</h3>
+      AI customer-support agent for Odoo 19. Answers WhatsApp and Live Chat from a knowledge base, and creates quotations, tickets and CRM leads.<br />
+      <sub><b>Python · Odoo 19 · LLM agents · WhatsApp Cloud API</b></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Kashyap-001/second-brain-template"><img src="assets/second-brain.jpg" alt="AI Second Brain for Claude Code and Cursor" /></a>
+      <h3>🧠 second-brain-template</h3>
+      Portable memory, rules and skills for Claude Code and Cursor agents, set up with one npx command.<br />
+      <sub><b>Claude Code · Cursor · CI-tested · MIT</b></sub>
+    </td>
+  </tr>
+</table>
 
 ## 🧰 Tech stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,ts,react,threejs,tailwind,vite,fastapi,cloudflare,workers,docker,aws,githubactions,git,linux,postgres,sqlite,rust&perline=9" alt="Python, TypeScript, React, Three.js, Tailwind, Vite, FastAPI, Cloudflare, Workers, Docker, AWS, GitHub Actions, Git, Linux, PostgreSQL, SQLite, Rust" />
 </p>
-<p align="center"><sub>Also: Odoo · Hono · MCP · Playwright · AWS Certified Cloud Practitioner</sub></p>
+<p align="center"><sub>Also: Odoo · Hono · MCP · Playwright</sub></p>
+
+## 🏅 Certification
+
+<a href="https://www.credly.com/badges/d5e0296d-94a2-43fd-8c3e-c325e227a62e"><img src="assets/aws-ccp.png" width="100" align="left" alt="AWS Certified Cloud Practitioner badge" /></a>
+
+**AWS Certified Cloud Practitioner**<br />
+Amazon Web Services · issued June 2025, valid until June 2028<br />
+<a href="https://www.credly.com/badges/d5e0296d-94a2-43fd-8c3e-c325e227a62e">Verify on Credly →</a>
+
+<br clear="left" />
 
 ## 📌 More
 
