@@ -1,21 +1,67 @@
-# Hi, I'm Kashyap 👋
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Kashyap Patel, software engineer building AI products: LLM agents, RAG and MCP servers" />
+</p>
 
-Software engineer building **AI products end to end**: LLM agents, retrieval (RAG) pipelines,
-MCP servers, and the web apps around them. I work AI-first: I design the system, direct coding
-agents, and review every change that ships.
+<p align="center">
+  <a href="https://www.linkedin.com/in/kashyap-patel6334"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://kashyap-001.github.io"><img src="https://img.shields.io/badge/Portfolio-Visit-ff2832?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="mailto:kashyap6334@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-27272a?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-- 💼 Software Engineer at **Jansoft Global**: AI SaaS products and client delivery
-- 🏭 **oni-forge** (private): a multi-agent software factory. An AI "company" of CEO, CTO, engineer, reviewer, QA and researcher agents that plans, builds, reviews and tests apps, with Playwright screenshots, end-to-end checks and weekly reports (self-check 87/87)
-- 🤖 [Ai_CallCenter](https://github.com/Kashyap-001/Ai_CallCenter): AI customer-support agent for Odoo 19 that answers WhatsApp and Live Chat, searches a knowledge base, and creates quotations, tickets and CRM leads
-- 🔌 [Odoo_MCP](https://github.com/Kashyap-001/Odoo_MCP): AI agents inside Odoo 18, plus an MCP server so external AI clients can work with Odoo data (6 LLM providers, 24 tools)
-- 🧠 [second-brain-template](https://github.com/Kashyap-001/second-brain-template): portable memory, rules and skills for Claude Code / Cursor agents (CI-tested, MIT)
-- 🛒 [Darshan Hardware](https://hardware-shop.darshanhardware.workers.dev): live product catalogue and owner admin for a real hardware store. React + Hono on Cloudflare Workers with D1, 38 tests including end-to-end, CI on every push
-- 🎨 [3D showcase](https://freelance-site.kashyap6334.workers.dev): interactive 3D site built with React Three Fiber, contact form straight to Telegram
-- 📚 [Odoo 19 Senior Masterclass](https://odoo19-docs.kashyap6334.workers.dev) ([repo](https://github.com/Kashyap-001/odoo19-docs)): course and docs site built with MkDocs Material
+## 👋 About me
+
+- 💼 Software Engineer at **Jansoft Global**: AI SaaS products, from the first client call to release
+- 🤖 I build **AI products end to end**: LLM agents, retrieval (RAG) pipelines, MCP servers, and the web apps around them
+- ⚡ I work AI-first: I design the system, direct coding agents, and review every change that ships
+- 🦀 Learning Rust
+
+## 🚀 Featured work
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://freelance-site.kashyap6334.workers.dev"><img src="assets/showcase.jpg" alt="3D showcase site" /></a>
+      <h3>🎨 3D Showcase</h3>
+      Interactive 3D site with an animated character, built with React Three Fiber. The contact form goes straight to Telegram.<br />
+      <sub><b>React · Three.js · Cloudflare Workers</b></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://hardware-shop.darshanhardware.workers.dev"><img src="assets/hardware.jpg" alt="Darshan Hardware catalogue" /></a>
+      <h3>🛒 Darshan Hardware</h3>
+      Live product catalogue and owner admin for a real hardware store. 38 tests including end-to-end, CI on every push.<br />
+      <sub><b>React · Hono · Cloudflare Workers + D1</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Kashyap-001/Odoo_MCP"><img src="https://raw.githubusercontent.com/Kashyap-001/Odoo_MCP/main/static/description/img/ai-chatbot-banner-v2.gif" alt="Ai ChatBot: AI in Odoo" /></a>
+      <h3>🔌 Odoo MCP Gateway</h3>
+      AI agents inside Odoo 18, plus an MCP server so external AI clients can work with Odoo data. 6 LLM providers, 24 tools.<br />
+      <sub><b>Python · Odoo · MCP · OWL</b></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://odoo19-docs.kashyap6334.workers.dev"><img src="assets/odoo-course.jpg" alt="Odoo 19 Senior Masterclass" /></a>
+      <h3>📚 Odoo 19 Senior Masterclass</h3>
+      A full course and docs site that takes developers from beginner to senior Odoo architect (<a href="https://github.com/Kashyap-001/odoo19-docs">repo</a>).<br />
+      <sub><b>MkDocs Material · Cloudflare Workers</b></sub>
+    </td>
+  </tr>
+</table>
+
+## 🤖 AI and agent projects
+
+- 🏭 **oni-forge** <sub>(private)</sub>: a multi-agent software factory. An AI "company" of CEO, CTO, engineer, reviewer, QA and researcher agents that plans, builds, reviews and tests apps, with Playwright screenshots, end-to-end checks and weekly reports (self-check 87/87)
+- 💬 **[Ai_CallCenter](https://github.com/Kashyap-001/Ai_CallCenter)**: AI customer-support agent for Odoo 19. Answers WhatsApp and Live Chat, searches a knowledge base, and creates quotations, tickets and CRM leads
+- 🧠 **[second-brain-template](https://github.com/Kashyap-001/second-brain-template)**: portable memory, rules and skills for Claude Code and Cursor agents (CI-tested, MIT)
+
+## 🧰 Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,react,threejs,tailwind,vite,fastapi,cloudflare,workers,docker,aws,githubactions,git,linux,postgres,sqlite,rust&perline=9" alt="Python, TypeScript, React, Three.js, Tailwind, Vite, FastAPI, Cloudflare, Workers, Docker, AWS, GitHub Actions, Git, Linux, PostgreSQL, SQLite, Rust" />
+</p>
+<p align="center"><sub>Also: Odoo · Hono · MCP · Playwright · AWS Certified Cloud Practitioner</sub></p>
+
+## 📌 More
+
 - 📱 [Torchit-NavScan](https://github.com/Kashyap-001/Torchit-NavScan): Android BLE scanner for assistive mobility hardware
 - 🌱 Open source: merged fix in [mstuttgart/odoo-snippets #15](https://github.com/mstuttgart/odoo-snippets/pull/15)
-- 🦀 Learning: Rust
-
-**Stack:** Python · TypeScript · React · React Three Fiber · FastAPI · Hono · Cloudflare Workers + D1 · Docker · GitHub Actions · AWS (Certified Cloud Practitioner) · Odoo
-
-📫 [LinkedIn](https://www.linkedin.com/in/kashyap-patel6334) · [Portfolio](https://kashyap-001.github.io) · kashyap6334@gmail.com
