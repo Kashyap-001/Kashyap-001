@@ -34,9 +34,9 @@ Every run ends with Playwright screenshots, end-to-end checks and a written repo
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://freelance-site.kashyap6334.workers.dev"><img src="assets/showcase.webp" alt="3D showcase site: an anime-style sword-draw intro, filmed from the live site" /></a>
+      <a href="https://freelance-site.kashyap6334.workers.dev"><img src="assets/oni-chibi-demo.webp" alt="The playable 3D Oni mascot: he waves, gets poked and petted, spins, switches to mesh view and gets dizzy" /></a>
       <h3>🎨 3D Showcase</h3>
-      Interactive 3D site with an anime-style, scroll-driven sword-draw intro, built with React Three Fiber. The contact form goes straight to Telegram.<br />
+      Interactive 3D site with an anime-style sword-draw intro and Oni, a playable 3D mascot: drag to spin, poke, pet, or switch to mesh view. Every move is code, no animation clips.<br />
       <sub><b>React · Three.js · Cloudflare Workers</b></sub>
     </td>
     <td width="50%" valign="top">
@@ -67,13 +67,13 @@ Every run ends with Playwright screenshots, end-to-end checks and a written repo
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Kashyap-001/Ai_CallCenter"><img src="assets/ai-callcenter.jpg" alt="AI Customer Support for Odoo 19" /></a>
+      <a href="https://github.com/Kashyap-001/Ai_CallCenter"><img src="assets/ai-callcenter-flow.webp" alt="A customer asks for a price on WhatsApp, the AI replies with a quote, and the quotation is created in Odoo" /></a>
       <h3>💬 Ai_CallCenter</h3>
       AI customer-support agent for Odoo 19. Answers WhatsApp and Live Chat from a knowledge base, and creates quotations, tickets and CRM leads.<br />
       <sub><b>Python · Odoo 19 · LLM agents · WhatsApp Cloud API</b></sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Kashyap-001/second-brain-template"><img src="assets/second-brain.jpg" alt="AI Second Brain for Claude Code and Cursor" /></a>
+      <a href="https://github.com/Kashyap-001/second-brain-template"><img src="assets/second-brain-memory.webp" alt="Lessons from each session flow into the agent's memory, which grows from 41 to 43 memories" /></a>
       <h3>🧠 second-brain-template</h3>
       Portable memory, rules and skills for Claude Code and Cursor agents, set up with one npx command.<br />
       <sub><b>Claude Code · Cursor · CI-tested · MIT</b></sub>
