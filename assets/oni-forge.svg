@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="t">
+  <title id="t">oni-forge: you set a goal, a CEO agent splits it into steps, a CTO agent plans each step, engineer, reviewer, QA and researcher agents do the work, and the app ships with tests, screenshots and a report</title>
+  <defs>
+    <radialGradient id="glow" cx="85%" cy="60%" r="55%">
+      <stop offset="0" stop-color="#ff2832" stop-opacity=".35"/>
+      <stop offset=".5" stop-color="#b3121b" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#08080c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".045"/>
+    </pattern>
+    <clipPath id="card"><rect width="1200" height="430" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .f { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .box { fill: #111118; stroke: #fff; stroke-opacity: .14; }
+    .hi { fill: #ff2832; fill-opacity: .1; stroke: #ff2832; stroke-width: 2; opacity: 0; animation: lit 7s ease-in-out infinite both; }
+    .h2 { animation-delay: 1s; } .h3 { animation-delay: 2s; } .h4 { animation-delay: 3s; } .h5 { animation-delay: 4.2s; }
+    @keyframes lit { 0%, 100% { opacity: 0; } 5%, 20% { opacity: 1; } 30% { opacity: 0; } }
+    .wire { fill: none; stroke: #ff2832; stroke-opacity: .6; stroke-width: 2; stroke-dasharray: 6 8; animation: flow 1.2s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -28; } }
+    .t { fill: #f4f4f5; font-weight: 700; }
+    .s { fill: #a1a1aa; }
+    .ok { fill: #ff6b72; font-weight: 700; }
+    @media (prefers-reduced-motion: reduce) { .hi, .wire { animation: none; } }
+  </style>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="430" fill="#08080c"/>
+    <rect width="1200" height="430" fill="url(#grid)"/>
+    <rect width="1200" height="430" fill="url(#glow)"/>
+
+    <text x="40" y="60" class="f" font-size="14" font-weight="600" letter-spacing="5" fill="#ff6b72">ONI-FORGE · MY MULTI-AGENT SOFTWARE FACTORY</text>
+    <text x="38" y="102" class="f t" font-size="34" font-weight="800">A software company run by AI agents</text>
+    <text x="1160" y="60" text-anchor="end" class="f s" font-size="13" letter-spacing="2">PRIVATE REPO</text>
+
+    <path class="wire" d="M210 252H260"/>
+    <path class="wire" d="M440 252H490"/>
+    <path class="wire" d="M650 252C680 252 680 163 710 163"/>
+    <path class="wire" d="M650 252C680 252 680 223 710 223"/>
+    <path class="wire" d="M650 252C680 252 680 283 710 283"/>
+    <path class="wire" d="M650 252C680 252 680 343 710 343"/>
+    <path class="wire" d="M950 163C975 163 975 252 1000 252"/>
+    <path class="wire" d="M950 223C975 223 975 252 1000 252"/>
+    <path class="wire" d="M950 283C975 283 975 252 1000 252"/>
+    <path class="wire" d="M950 343C975 343 975 252 1000 252"/>
+
+    <rect class="box" x="40" y="218" width="170" height="68" rx="12"/>
+    <rect class="hi" x="40" y="218" width="170" height="68" rx="12"/>
+    <text x="58" y="246" class="f t" font-size="19">You</text>
+    <text x="58" y="271" class="f s" font-size="14">set the goal</text>
+
+    <rect class="box" x="260" y="218" width="180" height="68" rx="12"/>
+    <rect class="hi h2" x="260" y="218" width="180" height="68" rx="12"/>
+    <text x="278" y="246" class="f t" font-size="19">CEO agent</text>
+    <text x="278" y="271" class="f s" font-size="14">splits it into steps</text>
+
+    <rect class="box" x="490" y="218" width="160" height="68" rx="12"/>
+    <rect class="hi h3" x="490" y="218" width="160" height="68" rx="12"/>
+    <text x="508" y="246" class="f t" font-size="19">CTO agent</text>
+    <text x="508" y="271" class="f s" font-size="14">plans each step</text>
+
+    <rect class="box" x="710" y="140" width="240" height="46" rx="10"/>
+    <rect class="box" x="710" y="200" width="240" height="46" rx="10"/>
+    <rect class="box" x="710" y="260" width="240" height="46" rx="10"/>
+    <rect class="box" x="710" y="320" width="240" height="46" rx="10"/>
+    <rect class="hi h4" x="710" y="140" width="240" height="46" rx="10"/>
+    <rect class="hi h4" x="710" y="200" width="240" height="46" rx="10"/>
+    <rect class="hi h4" x="710" y="260" width="240" height="46" rx="10"/>
+    <rect class="hi h4" x="710" y="320" width="240" height="46" rx="10"/>
+    <text x="728" y="169" class="f s" font-size="15"><tspan class="t">Engineer</tspan> · writes the code</text>
+    <text x="728" y="229" class="f s" font-size="15"><tspan class="t">Reviewer</tspan> · checks every diff</text>
+    <text x="728" y="289" class="f s" font-size="15"><tspan class="t">QA</tspan> · tests it in a browser</text>
+    <text x="728" y="349" class="f s" font-size="15"><tspan class="t">Researcher</tspan> · looks things up</text>
+
+    <rect class="box" x="1000" y="192" width="160" height="120" rx="12"/>
+    <rect class="hi h5" x="1000" y="192" width="160" height="120" rx="12"/>
+    <text x="1018" y="222" class="f t" font-size="19">Shipped</text>
+    <text x="1018" y="250" class="f s" font-size="14"><tspan class="ok">✓</tspan> tests green</text>
+    <text x="1018" y="274" class="f s" font-size="14"><tspan class="ok">✓</tspan> screenshots</text>
+    <text x="1018" y="298" class="f s" font-size="14"><tspan class="ok">✓</tspan> a written report</text>
+
+    <text x="40" y="404" class="f" font-size="14" fill="#71717a">Python · Claude + Gemini agents · Paperclip dashboard · Playwright · 87/87 self-checks green</text>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="429" rx="18" fill="none" stroke="#ff2832" stroke-opacity=".25"/>
+</svg>

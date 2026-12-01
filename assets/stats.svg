@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-labelledby="t">
+  <title id="t">4 live sites built and shipped; 7 LLM providers behind one support agent; 24 MCP tools that let AI work inside Odoo; 87 of 87 self-checks green on my agent factory</title>
+  <style>
+    .f { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .tile { animation: rise .7s ease-out backwards; }
+    .d2 { animation-delay: .15s; } .d3 { animation-delay: .3s; } .d4 { animation-delay: .45s; }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px); } }
+    .n { fill: #ff4d55; font-weight: 800; }
+    .l { fill: #a1a1aa; }
+    @media (prefers-reduced-motion: reduce) { .tile { animation: none; } }
+  </style>
+  <g class="tile">
+    <rect x=".5" y=".5" width="275" height="149" rx="14" fill="#0e0e14" stroke="#ff2832" stroke-opacity=".25"/>
+    <text x="28" y="70" class="f n" font-size="48">4</text>
+    <text x="28" y="104" class="f l" font-size="16">live sites I built</text>
+    <text x="28" y="126" class="f l" font-size="16">and shipped</text>
+  </g>
+  <g class="tile d2">
+    <rect x="308.5" y=".5" width="275" height="149" rx="14" fill="#0e0e14" stroke="#ff2832" stroke-opacity=".25"/>
+    <text x="336" y="70" class="f n" font-size="48">7</text>
+    <text x="336" y="104" class="f l" font-size="16">LLM providers behind</text>
+    <text x="336" y="126" class="f l" font-size="16">one support agent</text>
+  </g>
+  <g class="tile d3">
+    <rect x="616.5" y=".5" width="275" height="149" rx="14" fill="#0e0e14" stroke="#ff2832" stroke-opacity=".25"/>
+    <text x="644" y="70" class="f n" font-size="48">24</text>
+    <text x="644" y="104" class="f l" font-size="16">MCP tools that let AI</text>
+    <text x="644" y="126" class="f l" font-size="16">work inside Odoo</text>
+  </g>
+  <g class="tile d4">
+    <rect x="924.5" y=".5" width="275" height="149" rx="14" fill="#0e0e14" stroke="#ff2832" stroke-opacity=".25"/>
+    <text x="952" y="70" class="f n" font-size="48">87/87</text>
+    <text x="952" y="104" class="f l" font-size="16">self-checks green on</text>
+    <text x="952" y="126" class="f l" font-size="16">my agent factory</text>
+  </g>
+</svg>

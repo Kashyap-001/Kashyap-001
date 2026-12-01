@@ -15,6 +15,20 @@
 - ⚡ I work AI-first: I design the system, direct coding agents, and review every change that ships
 - 🦀 Learning Rust
 
+<p align="center">
+  <img src="assets/stats.svg" width="100%" alt="4 live sites built and shipped · 7 LLM providers behind one support agent · 24 MCP tools that let AI work inside Odoo · 87/87 self-checks green on my agent factory" />
+</p>
+
+## 🏭 Flagship: oni-forge
+
+<p align="center">
+  <img src="assets/oni-forge.svg" width="100%" alt="oni-forge: you set a goal, a CEO agent splits it into steps, a CTO agent plans each step, engineer, reviewer, QA and researcher agents do the work, and the app ships with tests, screenshots and a report" />
+</p>
+
+My own multi-agent software factory <sub>(private repo)</sub>. I give it a goal. A CEO agent breaks the goal into steps,
+a CTO agent plans each step, and engineer, reviewer, QA and researcher agents build, review and test the app.
+Every run ends with Playwright screenshots, end-to-end checks and a written report.
+
 ## 🚀 Featured work
 
 <table>
@@ -48,9 +62,8 @@
   </tr>
 </table>
 
-## 🤖 AI and agent projects
+## 🤖 More AI projects
 
-- 🏭 **oni-forge** <sub>(private)</sub>: a multi-agent software factory. An AI "company" of CEO, CTO, engineer, reviewer, QA and researcher agents that plans, builds, reviews and tests apps, with Playwright screenshots, end-to-end checks and weekly reports (self-check 87/87)
 - 💬 **[Ai_CallCenter](https://github.com/Kashyap-001/Ai_CallCenter)**: AI customer-support agent for Odoo 19. Answers WhatsApp and Live Chat, searches a knowledge base, and creates quotations, tickets and CRM leads
 - 🧠 **[second-brain-template](https://github.com/Kashyap-001/second-brain-template)**: portable memory, rules and skills for Claude Code and Cursor agents (CI-tested, MIT)
 
